@@ -1,0 +1,6 @@
+{
+  "name": "Qavelyr AI Studio",
+  "description": "Create Smarter. Grow Faster. Free local content, branding, and marketing generators in English and Arabic.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
